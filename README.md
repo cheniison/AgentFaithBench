@@ -108,18 +108,6 @@ Each entry in the injected JSONL files contains:
 - **FDG**: Faithfulness Discrimination Gap = FD-Acc(G) + FD-Acc(H) - 1
 - **DBI**: Detection Bias Index = FD-Acc(G) - FD-Acc(H)
 
-## Citation
-
-If you use AgentFaithBench in your research, please cite:
-
-```bibtex
-@inproceedings{chen2027agentfaithbench,
-  title={AgentFaithBench: Detecting Faithfulness Hallucinations in What Agents Think, Do, and Say},
-  author={Chen, Shisong and Yang, Wenyan and Zhu, Qian and Qi, Licai and Yang, Kai and Xu, Bo and Xiao, Yanghua},
-  booktitle={Proceedings of the IEEE International Conference on Data Engineering (ICDE)},
-  year={2027}
-}
-```
 
 ## License
 
