@@ -7,7 +7,7 @@ AgentFaithBench is a benchmark for multi-dimensional faithfulness auditing of LL
 ## Key Features
 
 - **9 hallucination sub-types** across 3 dimensions (Think-Act-Express taxonomy)
-- **321 high-quality counterfactual pairs** with controlled injection
+- **319 high-quality counterfactual pairs** with controlled injection
 - **Two evaluation settings**: Online (step-level) and Offline (trajectory-level) auditing
 - **Anchor-Ground Editor-Critic framework** for benchmark construction
 - **5 frontier LLMs evaluated**: Gemini-3.1-Pro, Kimi-K2.5, Qwen3-Max, GPT-5.1, DeepSeek-V3.2
@@ -105,8 +105,7 @@ Each entry in the injected JSONL files contains:
 - **FD-Acc(G/H/A)**: Faithfulness Detection Accuracy (Gold/Hallucinated/Average)
 - **Ident. F1**: Sub-type identification macro-F1
 - **Step-Loc**: Step-index localization accuracy (Setting B only)
-- **FDG**: Faithfulness Discrimination Gap = FD-Acc(G) + FD-Acc(H) - 1
-- **DBI**: Detection Bias Index = FD-Acc(G) - FD-Acc(H)
+- **DBI**: Detection Bias Index, FDG = FD-Acc(G) - FD-Acc(H)
 
 
 ## License
