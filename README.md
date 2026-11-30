@@ -42,9 +42,9 @@ AgentFaithBench/
     ├── processed/
     │   └── filtered_trajectories/  # 67 filtered seed trajectories
     └── output/
-        ├── injected/             # 321 counterfactual pairs
+        ├── injected/             # 319 counterfactual pairs
         │   ├── thinking.jsonl    # 135 Thinking hallucination pairs
-        │   ├── action.jsonl      # 66 Action hallucination pairs
+        │   ├── action.jsonl      # 64 Action hallucination pairs
         │   └── expression.jsonl  # 120 Expression hallucination pairs
         └── detection/            # Detection results (5 models × 3 dims × 2 settings)
 ```
